@@ -1,0 +1,9 @@
+{
+  "uuid": "ha-energy-bar@zoonim116.github.io",
+  "name": "HA Energy Bar",
+  "description": "Live solar, battery, grid and home load from Home Assistant in the top bar, with today's energy totals.\n\nConnects to Home Assistant with a long-lived access token and keeps the values live over the WebSocket API. Inverter sensors (Deye / Solarman / Modbus style names) are detected automatically and can be overridden by hand.",
+  "shell-version": ["45", "46", "47", "48", "49", "50", "51"],
+  "url": "https://github.com/zoonim116/HA-Energy-Bar-GNOME",
+  "settings-schema": "org.gnome.shell.extensions.ha-energy-bar",
+  "version-name": "0.1.0"
+}

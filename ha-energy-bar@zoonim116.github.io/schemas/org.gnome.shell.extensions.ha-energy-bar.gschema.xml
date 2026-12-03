@@ -1,0 +1,81 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<schemalist>
+  <schema id="org.gnome.shell.extensions.ha-energy-bar" path="/org/gnome/shell/extensions/ha-energy-bar/">
+    <!-- Connection -->
+    <key name="base-url" type="s">
+      <default>''</default>
+      <summary>Home Assistant URL</summary>
+    </key>
+    <key name="cf-client-id" type="s">
+      <default>''</default>
+      <summary>Cloudflare Access client id</summary>
+    </key>
+    <key name="token-fallback" type="s">
+      <default>''</default>
+      <summary>Access token, only when the keyring is unavailable</summary>
+    </key>
+    <key name="cf-client-secret-fallback" type="s">
+      <default>''</default>
+      <summary>Cloudflare Access secret, only when the keyring is unavailable</summary>
+    </key>
+    <key name="reconnect-request" type="u">
+      <default>0</default>
+      <summary>Bumped by Preferences to make the extension reconnect</summary>
+    </key>
+
+    <!-- Top bar and popup -->
+    <key name="menu-items" type="as">
+      <default>['pv', 'load', 'battery', 'grid']</default>
+      <summary>Values shown in the top bar</summary>
+      <description>Any of pv, pvTotal, load, battery, batteryPower, grid, gen, car, temp.</description>
+    </key>
+    <key name="show-icons" type="b">
+      <default>true</default>
+      <summary>Show icons in the top bar</summary>
+    </key>
+    <key name="use-watts" type="b">
+      <default>false</default>
+      <summary>Show power in W instead of kW</summary>
+    </key>
+    <key name="phosphor" type="s">
+      <choices>
+        <choice value="green"/>
+        <choice value="amber"/>
+        <choice value="ice"/>
+      </choices>
+      <default>'green'</default>
+      <summary>Popup colour</summary>
+    </key>
+
+    <!-- Sensors and signs -->
+    <key name="overrides" type="s">
+      <default>'{}'</default>
+      <summary>Sensors chosen by hand</summary>
+      <description>JSON object: role → entity id. Empty means auto-detect.</description>
+    </key>
+    <key name="grid-sign" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="plus"/>
+        <choice value="minus"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Grid sign: plus means "+" is import</summary>
+    </key>
+    <key name="battery-sign" type="s">
+      <choices>
+        <choice value="auto"/>
+        <choice value="plus"/>
+        <choice value="minus"/>
+      </choices>
+      <default>'auto'</default>
+      <summary>Battery sign: plus means "+" is charging</summary>
+    </key>
+
+    <!-- Written by the extension for Preferences -->
+    <key name="runtime-state" type="s">
+      <default>'{}'</default>
+      <summary>Connection status, detected sensors and learned signs (JSON)</summary>
+    </key>
+  </schema>
+</schemalist>

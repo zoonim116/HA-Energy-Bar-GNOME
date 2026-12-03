@@ -1,0 +1,19 @@
+/* Layout only; the popup's phosphor colours are set inline from lib/format.js. */
+
+.hae-panel {
+  spacing: 10px;
+}
+
+.hae-panel-item {
+  spacing: 3px;
+}
+
+.hae-panel-label {
+  font-weight: 500;
+  font-feature-settings: "tnum";
+}
+
+.hae-popup {
+  width: 360px;
+  spacing: 12px;
+}

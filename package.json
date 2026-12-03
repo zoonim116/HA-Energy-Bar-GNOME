@@ -1,0 +1,8 @@
+{
+  "name": "ha-energy-bar-gnome",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "test": "node tests/run.js"
+  }
+}
